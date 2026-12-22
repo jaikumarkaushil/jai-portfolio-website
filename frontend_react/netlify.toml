@@ -1,0 +1,11 @@
+# The portfolio moved to https://jaikaushil.com.
+# Skip the old React build and send every request there with a permanent redirect.
+[build]
+  command = "echo 'redirect only'"
+  publish = "public"
+
+[[redirects]]
+  from = "/*"
+  to = "https://jaikaushil.com/"
+  status = 301
+  force = true
